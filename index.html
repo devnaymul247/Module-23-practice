@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM events</title>
+</head>
+
+<body>
+    <h1>Dom doma dom dom</h1>
+    <button onclick="makeRed()">Make Red</button>
+    <button id="make-green"> Make green</button>
+    <button id="make-gold">Make gold</button>
+
+    <h2 id="user-info">No user</h2>
+    <button id="login-btn">Login</button>
+
+    <p id="name-line">No name</p>
+    <input type="text" id="input-name">
+    <button id="btn-update">Update</button>
+
+    <script>
+        document.getElementById('btn-update')
+            .addEventListener('click', function () {
+                // console.log("is it working?")
+                const valuOfName = document.getElementById('input-name').value;
+                document.getElementById('name-line').innerText = valuOfName;
+            })
+    </script>
+</body>
+
+</html>
